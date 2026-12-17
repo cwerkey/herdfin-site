@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="What the Herdfin apps keep on your device, what they send, and to whom.">
+<title>Privacy policy · Herdfin</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../icon.png">
+<link rel="apple-touch-icon" href="../icon.png">
+</head>
+<body>
+<header class="site">
+  <a class="brand" href="../"><img src="../icon.png" alt="" width="32" height="32">Herdfin</a>
+  <nav aria-label="Site">
+    <a href="../privacy/" aria-current="page">Privacy</a>
+    <a href="../terms/">Terms</a>
+    <a href="../support/">Support</a>
+  </nav>
+</header>
+<main>
+<h1>Privacy policy</h1>
+<p class="updated">Last updated: <span>16 December 2026</span></p>
+
+<p>Herdfin plays what is on a Jellyfin server, your own or one someone shares with you, on Apple&nbsp;TV, iPhone and Roku. It is made by <span>Caleb Werkmeister</span> (“we”).</p>
+
+<div class="box">
+<p><strong>In short:</strong> the app sends nothing to us. There is no Herdfin account, no ads, no analytics and no tracking. The app talks to the Jellyfin server you sign in to; the one exception is the sample library (below).</p>
+<p>Whoever runs that server can see what it records, such as what you watched and which devices are signed in. We never see it.</p>
+</div>
+
+<h2>What the app keeps on your device</h2>
+<ul>
+  <li><strong>Your sign-in:</strong> the server’s address and name, your user name and the sign-in key the server gave the app. On Apple&nbsp;TV and iPhone it is in the keychain (Apple’s protected storage), on this device only; on Roku, in the storage Roku gives each app. Your password is never kept: it goes to your server once, when you sign in.</li>
+  <li><strong>The last server you used</strong>, so the sign-in screen can offer it again, even after you sign out.</li>
+  <li><strong>Your settings</strong> on Apple&nbsp;TV and iPhone: the caption and sound language you last picked and, on iPhone, your download settings; also a note of which pages your server offers.</li>
+  <li><strong>A device number</strong> made at random when the app is installed (on Roku, the one Roku gives the app), so your server can tell your devices apart.</li>
+  <li><strong>A list of videos your server may still think are playing</strong>, so the app can tell it they stopped.</li>
+  <li><strong>Copies of pictures and pages</strong> from your server, for speed. Your device may clear them at any time.</li>
+  <li><strong>Apple&nbsp;TV:</strong> up to ten titles each from Continue Watching and Next Up for the Top Shelf (name, episode, how far you watched, and where its picture is on your server). Never your sign-in key; removed when you sign out.</li>
+  <li><strong>iPhone:</strong> your downloads, their list, and how far you watched offline until your server can be told. Downloads stay out of iCloud backups. You can delete them in Downloads, and once watched they delete themselves after the time you choose (7&nbsp;days unless you change it). Signing out does not delete them, but another sign-in cannot see them.</li>
+  <li><strong>Apple&nbsp;TV and iPhone:</strong> technical notes in the device’s own log, with sign-in keys hidden. They are not sent anywhere.</li>
+</ul>
+
+<h2>What the app sends, and to whom</h2>
+
+<h3>To your Jellyfin server</h3>
+<ul>
+  <li>to sign in: your Quick Connect code, or your user name and password;</li>
+  <li>requests for pages, pictures and videos;</li>
+  <li>what you play, when you pause or stop, and how far you got, so the server can offer Continue Watching; and titles you mark as watched or not;</li>
+  <li>the app’s name and version, your device’s name as its system gives it to apps, the device number, what the device can play and the picture quality it asks for.</li>
+</ul>
+<p>Your server may keep records of these.</p>
+
+<h3>To the Herdfin plugin, if your server has it</h3>
+<p>The plugin runs on your server. The app asks it for page layouts, your playback settings and the server’s status. On Apple&nbsp;TV and iPhone, a search for a title that is not in the library, or a request to add one, goes to the plugin, which passes it to the request service set up on that server. Pictures of those titles come from your server too; the app loads them from nowhere else.</p>
+
+<h3>Herd Connect (iPhone)</h3>
+<p>Approving another device’s code sends the approval to your server. Face&nbsp;ID or your passcode is checked by your iPhone; the app only learns whether it passed.</p>
+
+<h3>Finding your server</h3>
+<p>On Apple&nbsp;TV and Roku, the sign-in screen asks your home network whether a Jellyfin server is there; the question says nothing about you. On iPhone, iOS asks you before the app can reach your home network.</p>
+
+<h3>Unencrypted addresses</h3>
+<p>If your server’s address starts with http:// rather than https://, what the app sends can be read along the way. On Apple&nbsp;TV the app warns you before you type a password for such a server on the internet, and offers Quick Connect, which sends no password.</p>
+
+<h3>The sample library</h3>
+<p>“Try the sample library” opens made-up titles built into the app. Their videos are public sample videos on Apple’s servers, and a sample download on iPhone is a public test video on the servers of the W3C, the body that looks after web standards. Those servers see an ordinary request from your device, as any website does: no sign-in, and nothing about you or your library.</p>
+
+<h3>Nothing else</h3>
+<p>Herdfin has no analytics, advertising, tracking or crash-reporting services, and it sells or shares nothing.</p>
+
+<h2>What Apple and Roku collect</h2>
+<p>Apple (the App Store and TestFlight) and Roku (its channel store) collect information under their own privacy policies, not this one. With TestFlight, for example, Apple can pass us crash reports and feedback you choose to send, and both Apple and Roku show us overall figures, such as how many people installed the app. The Roku app also tells the Roku when it has finished starting, as Roku asks every app to do.</p>
+
+<h2>Children</h2>
+<p>Herdfin does not collect information from anyone, children included.</p>
+
+<h2>Removing what Herdfin keeps</h2>
+<p>Sign out in Herdfin’s Settings: that removes your sign-in from the device and tells your server. On iPhone, delete downloads in Downloads. Then delete the app (on Roku, remove the channel) to remove everything else it kept. What your server keeps is up to whoever runs it.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted here with a new date.</p>
+
+<h2>Questions</h2>
+<p>Write to <a href="mailto:support@werkey.tech">support@werkey.tech</a>.</p>
+</main>
+<footer class="site">
+  <p>© 2026 <span>Caleb Werkmeister</span></p>
+  <p>Herdfin is not made by, endorsed by or affiliated with the Jellyfin project.</p>
+</footer>
+</body>
+</html>
